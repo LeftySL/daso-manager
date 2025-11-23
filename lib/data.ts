@@ -1,0 +1,68 @@
+import { ForestCase } from '@/types'; 
+
+export const cases: ForestCase[] = [
+  {
+    id: '1',
+    clientName: 'Γεώργιος Παπαδόπουλος',
+    kaek: '050142304008',
+    area: 4500,
+    location: 'Μαραθώνας, Αττική',
+    status: 'PENDING',
+    submissionDate: '2023-11-15',
+    description: 'Αγροτεμάχιο με καλλιέργεια ελιάς (50 δέντρα) και χαμηλή θαμνώδη βλάστηση. Υπάρχει παλαιά περίφραξη από το 1980.',
+    coordinates: { lat: 38.1500, lng: 23.9500 },
+    evidence: {
+      videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4', 
+      thumbnailUrl: 'https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&w=1000&auto=format&fit=crop',
+      documentsCount: 3,
+    },
+  },
+  {
+    id: '2',
+    clientName: 'Ελένη Δημητρίου',
+    kaek: '050142304112',
+    area: 2100,
+    location: 'Πεντέλη, Αττική',
+    status: 'IN_PROGRESS',
+    submissionDate: '2023-12-02',
+    description: 'Οικόπεδο εντός οικισμού με κτίσμα (αποθήκη). Η έκταση χαρακτηρίστηκε ως ΔΔ στον δασικό χάρτη εκ παραδρομής.',
+    coordinates: { lat: 38.0500, lng: 23.8600 },
+    evidence: {
+      videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1448375240586-dfd8f3793371?q=80&w=1000&auto=format&fit=crop',
+      documentsCount: 5,
+    },
+  },
+  {
+    id: '3',
+    clientName: 'Συνεταιρισμός "Η Ελιά"',
+    kaek: '120145504001',
+    area: 12500,
+    location: 'Καλαμάτα, Μεσσηνία',
+    status: 'APPROVED',
+    submissionDate: '2023-10-10',
+    description: 'Μεγάλη ενιαία έκταση ελαιοκαλλιέργειας. Προσκομίστηκαν αεροφωτογραφίες του 1945 που αποδεικνύουν αγροτική χρήση.',
+    coordinates: { lat: 37.0400, lng: 22.1100 },
+    evidence: {
+      videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1502085671122-2d218cd434e6?q=80&w=1000&auto=format&fit=crop',
+      documentsCount: 12,
+    },
+  },
+  {
+    id: '4',
+    clientName: 'Ιωάννης Καραχάλιος',
+    kaek: '050149904022',
+    area: 3200,
+    location: 'Πάρνηθα, Αττική',
+    status: 'REJECTED',
+    submissionDate: '2023-09-15',
+    description: 'Δασική έκταση με πυκνή βλάστηση χαλεπίου πεύκης. Δεν εντοπίστηκαν ίχνη καλλιέργειας κατά την αυτοψία.',
+    coordinates: { lat: 38.1700, lng: 23.7200 },
+    evidence: {
+      videoUrl: 'https://media.w3.org/2010/05/sintel/trailer_hd.mp4',
+      thumbnailUrl: 'https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=1000&auto=format&fit=crop',
+      documentsCount: 1,
+    },
+  },
+];
